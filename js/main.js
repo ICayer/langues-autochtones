@@ -7,11 +7,10 @@
 // Utilisé par : index.html
 //
 // 2627_langues_autochtones_Web
-// Isabel Cayer · Atelier Love & Code · 2026
+// Isabel Cayer · Atelier Love & Code · 2026-2027
 // ==================================================
 
 import { loadData } from './data/dataLoader.js';
-import { dataStore } from './data/dataStore.js';
 import { initEchelles, majEchelles } from './utils/echelles.js';
 import { cadreZone } from './utils/cadres.js';
 import { initI18n } from './utils/i18n.js';
@@ -71,8 +70,6 @@ async function init() {
   });
 
   initScroll(miseAJour);   // 5. TOUJOURS EN DERNIER
-
-  console.log(`Données chargées : ${dataStore.nations.length} nations, ${dataStore.communautes.length} communautés`);
 }
 
 init();

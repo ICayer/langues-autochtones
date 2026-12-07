@@ -2,7 +2,7 @@
 
 Page Web interactive (scrollytelling) sur les 11 langues et les 55 communautés des Premiers Peuples au Québec.
 
-Recherche et rédaction : Catherine A. Gagnon et Dorothée Dubé · Design et prototypage : Isabel Cayer, Atelier Love & Code
+Projet : Catherine A. Gagnon et Isabel Cayer (Atelier Love & Code)
 
 ## Tester en local
 
@@ -18,4 +18,4 @@ Contour du Québec : [Natural Earth](https://www.naturalearthdata.com/) (Admin 1
 
 ## Licence
 
-Code : MIT (voir LICENSE). Textes et graphisme : à confirmer.
+Code : MIT (voir LICENSE). Textes et graphisme : CC BY-NC-ND 4.0. Données : licence de chaque source (voir Données).

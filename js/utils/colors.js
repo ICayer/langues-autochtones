@@ -7,7 +7,7 @@
 // Utilisé par : layers/, components/
 //
 // 2627_langues_autochtones_Web
-// Isabel Cayer · Atelier Love & Code · 2026
+// Isabel Cayer · Atelier Love & Code · 2026-2027
 // ==================================================
 
 // PROVISOIRE (G-12) : palette de travail pour le spike seulement.

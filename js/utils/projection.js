@@ -8,7 +8,7 @@
 // Utilisé par : js/layouts/layoutTerritoire.js
 //
 // 2627_langues_autochtones_Web
-// Isabel Cayer · Atelier Love & Code · 2026
+// Isabel Cayer · Atelier Love & Code · 2026-2027
 // ==================================================
 
 // Écran large : la carte entière tient dans la hauteur de l'écran

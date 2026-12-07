@@ -8,7 +8,7 @@
 // Utilisé par : main.js (deux étapes de la zone E), js/layers/roueLayer.js (géométrie)
 //
 // 2627_langues_autochtones_Web
-// Isabel Cayer · Atelier Love & Code · 2026
+// Isabel Cayer · Atelier Love & Code · 2026-2027
 // ==================================================
 
 import { dataStore } from '../data/dataStore.js';
