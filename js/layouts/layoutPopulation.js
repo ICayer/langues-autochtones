@@ -62,6 +62,14 @@ function beeswarm(communautes, orientation, echelle, ligneAxe) {
   return noeuds;
 }
 
+/**
+ * 7 déc. 2026 : ordre fixe par id ; le beeswarm (hasard fixé) donne alors la même disposition
+ * après chaque réexport de la source. On trie une copie : dataStore n'est jamais modifié.
+ */
+function communautesParId() {
+  return [...dataStore.communautes].sort((a, b) => a.id_communaute - b.id_communaute);
+}
+
 /** Nations de la plus petite à la plus grande (C-02). */
 function nationsParTaille() {
   return [...dataStore.nations].sort((a, b) => a.population_nation - b.population_nation);
@@ -95,7 +103,7 @@ function dispositionHorizontale(cadre, positions) {
   const yAxe = y + ESPACE_NATIONS_AXE + rayonMaxCommunaute;
   const x = d3.scaleSqrt().domain([0, POPULATION_MAX_AXE]).range([gauche, gauche + largeur]);
 
-  beeswarm(dataStore.communautes, 'horizontale', x, yAxe)
+  beeswarm(communautesParId(), 'horizontale', x, yAxe)
     .forEach(n => positions.set(n.cle, { x: n.x, y: n.y, r: n.r }));
 }
 
@@ -129,7 +137,7 @@ function dispositionVerticale({ gauche, largeur, haut }, positions) {
   const xAxe = debutDroite + (gauche + largeur - debutDroite) / 2;
   const yEchelle = d3.scaleSqrt().domain([0, POPULATION_MAX_AXE]).range([bas, haut]);
 
-  beeswarm(dataStore.communautes, 'verticale', yEchelle, xAxe)
+  beeswarm(communautesParId(), 'verticale', yEchelle, xAxe)
     .forEach(n => positions.set(n.cle, { x: n.x, y: n.y, r: n.r }));
 }
 

@@ -49,11 +49,14 @@ export function layoutNations(cadre) {
     positions.set(`n-${nation.id_nation}`, { x, y, r: RAYON_NATION });
 
     // Les communautés en petite grille sous leur nation
-    nation.communautes.forEach((communaute, j) => {
-      const dx = (j % COMMUNAUTES_PAR_RANGEE - (COMMUNAUTES_PAR_RANGEE - 1) / 2) * ESPACE_COMMUNAUTES;
-      const dy = RAYON_NATION + 18 + Math.floor(j / COMMUNAUTES_PAR_RANGEE) * ESPACE_COMMUNAUTES;
-      positions.set(`c-${communaute.id_communaute}`, { x: x + dx, y: y + dy, r: RAYON_COMMUNAUTE });
-    });
+    // 7 déc. 2026 : ordre alphabétique, comme les nations ; l'ordre de la source ne compte pas.
+    [...nation.communautes]
+      .sort((a, b) => a.nom_communaute.localeCompare(b.nom_communaute, 'fr'))
+      .forEach((communaute, j) => {
+        const dx = (j % COMMUNAUTES_PAR_RANGEE - (COMMUNAUTES_PAR_RANGEE - 1) / 2) * ESPACE_COMMUNAUTES;
+        const dy = RAYON_NATION + 18 + Math.floor(j / COMMUNAUTES_PAR_RANGEE) * ESPACE_COMMUNAUTES;
+        positions.set(`c-${communaute.id_communaute}`, { x: x + dx, y: y + dy, r: RAYON_COMMUNAUTE });
+      });
   });
 
   return positions;
